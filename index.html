@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Deep Collection | Anasayfa</title>
+    <link rel="stylesheet" href="stil.css">
+</head>
+<body>
+
+    <nav>
+        <a href="index.html">Anasayfa</a>
+        <a href="yeniz-sezon.html">Yeni Sezon</a>
+        <a href="iletişim.html">İletişim</a>
+    </nav>
+
+    <h1>Deep Collection</h1>
+
+    <div class="slider-cerceve"> 
+        <div class="slider-tren"> 
+            <img src="slider1.jpeg" alt="Dükkan Dış"> 
+            <img src="slider2.jpeg" alt="Dükkan İç"> 
+        </div>
+    </div>
+
+    <section>
+        
+        <div class="gallery-item">
+            <img src="https://cdn.qukasoft.com/f/368946/bzR6WmFtNG0vcUp3ZUdFOVU1NG5hQT09/p/deep-rolling-baskili-oversize-unisex-beyaz-tshirt-40380374-sw1200sh1800.webp" alt="Tshirt">
+            <h3>Öpcük T-shirt</h3>
+            <p>450 TL</p>
+            <button>Sepete Ekle</button>
+            <button>Satın Al</button>
+        </div>
+
+        <div class="gallery-item">
+            <img src="https://lesbenjamins.com/cdn/shop/files/LB25FWCLAMUTS-402_1096_8.jpg?v=1757060174" alt="Tshirt">
+            <h3>Lö-Bünyamin</h3>
+            <p>450 TL</p>
+            <button>Sepete Ekle</button>
+            <button>Satın Al</button>
+        </div>
+
+        <div class="gallery-item">
+            <img src="https://8f7eaa.a-cdn.akinoncloud.com/products/2025/11/04/764217/80a8ee1e-7dc7-4ca2-b1b1-36863ad03d23_size1040x1386_cropCenter.jpg" alt="Pantolon">
+            <h3>Gap Pantolon</h3>
+            <p>2100 TL</p>
+            <button>Sepete Ekle</button>
+            <button>Satın Al</button>
+        </div>
+
+        <div class="gallery-item">
+            <img src="https://cdn.kaft.com/mnresize/1200/1200/static/images/hoodie/1818_1.jpg?cacheID=1747983624000" alt="Sweatshirt">
+            <h3>Kaft Sweat</h3>
+            <p>3000 TL</p>
+            <button>Sepete Ekle</button>
+            <button>Satın Al</button>
+        </div>
+
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Deep Collection - Yalçın Giyim Ltd.</p>
+        <p>Yalçın REİSİM</p>
+    </footer>
+<script>
+    const tren = document.querySelector('.slider-tren');
+    let sora = 0;
+
+    setInterval(() => {
+        sora = (sora + 1) % 2;
+        tren.style.transform = `translateX(-${sora * 50}%)`;  }, 3000); 
+</script>
+</body>
+</html>
